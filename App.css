@@ -1,0 +1,104 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.portfolio-item {
+  cursor: pointer;
+}
+
+.portfolio-item .overlay {
+  background-color: rgba(26, 188, 156, 0.8);
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.portfolio-item:hover .overlay {
+  opacity: 1;
+}
+
+.portfolio-item:hover img {
+  transform: scale(1.05);
+  transition: all 0.4s ease;
+}
+.overlay {
+  background-color: rgba(26, 188, 156, 0.9); 
+  opacity: 0;
+  transition: 0.4s ease;
+}
+
+.overlay i {
+  transform: scale(0);
+  transition: 0.4s ease;
+}
+
+.position-relative:hover .overlay {
+  opacity: 1;
+}
+
+.portfolio-item {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-item .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(26, 188, 156, 0.9); 
+  opacity: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.4s ease;
+}
+
+.portfolio-item .overlay i {
+  font-size: 4rem;
+  color: white;
+  transform: scale(0);
+  transition: transform 0.4s ease;
+}
+
+.portfolio-item:hover .overlay {
+  opacity: 1;
+}
+
+.portfolio-item:hover .overlay i {
+  transform: scale(1);
+}
